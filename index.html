@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111827" />
+    <title>Sunbyte: Monster Trails</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="cabinet" aria-label="Sunbyte: Monster Trails game">
+      <header class="brandbar">
+        <div>
+          <span class="eyebrow">POCKET ADVENTURE</span>
+          <h1>SUNBYTE</h1>
+        </div>
+        <div class="status-lights" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </header>
+
+      <section class="screen-shell">
+        <canvas id="game" width="240" height="160" tabindex="0" aria-label="Game screen"></canvas>
+        <div class="screen-glare" aria-hidden="true"></div>
+      </section>
+
+      <section class="helpbar" aria-label="Controls">
+        <div><kbd>WASD</kbd><span>MOVE</span></div>
+        <div><kbd>Z / ↵</kbd><span>ACTION</span></div>
+        <div><kbd>X / ESC</kbd><span>BACK</span></div>
+        <div><kbd>M</kbd><span>MUTE</span></div>
+      </section>
+
+      <div class="mobile-controls" aria-label="Touch controls">
+        <div class="dpad">
+          <button data-key="ArrowUp" class="up" aria-label="Up">▲</button>
+          <button data-key="ArrowLeft" class="left" aria-label="Left">◀</button>
+          <button data-key="ArrowRight" class="right" aria-label="Right">▶</button>
+          <button data-key="ArrowDown" class="down" aria-label="Down">▼</button>
+          <span class="dpad-center"></span>
+        </div>
+        <div class="action-pad">
+          <button data-key="KeyX" class="btn-b" aria-label="Back">B</button>
+          <button data-key="KeyZ" class="btn-a" aria-label="Action">A</button>
+        </div>
+      </div>
+
+      <footer>
+        <span>ORIGINAL MONSTER RPG</span>
+        <button id="reset-save" type="button">RESET SAVE</button>
+      </footer>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
