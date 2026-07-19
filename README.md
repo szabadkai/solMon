@@ -23,7 +23,9 @@ Movement is animated on native pixel steps with directional gait frames, buffere
 
 ## Play
 
-Open `index.html` in a browser, or serve the folder locally:
+Play the latest version at **[szabadkai.github.io/solMon](https://szabadkai.github.io/solMon/)**.
+
+To run it locally, open `index.html` in a browser or serve the folder:
 
 ```bash
 python3 -m http.server 4173
